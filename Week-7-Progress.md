@@ -10,6 +10,7 @@ Rob<br>
 
 Valhalla<br>
 - Working on a skull asset<br>
+- Updating the wiki<br>
 
 Liam<br>
 - Create modified drinks<br>
@@ -24,7 +25,7 @@ Ishan<br>
 - Creating a design intent document for recipe mixing<br>
 
 Valhalla<br>
-- n/a<br>
+- Following up with team mates<br>
 
 Liam<br>
 - Finished texturing the assets<br>
